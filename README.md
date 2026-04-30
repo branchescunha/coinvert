@@ -1,61 +1,59 @@
 # Coinvert
 
-Conversor de moedas moderno desenvolvido com HTML, CSS e JavaScript, projetado para realizar conversões rápidas e flexíveis entre múltiplas moedas, incluindo Bitcoin.
+Coinvert é uma aplicação web para conversão de moedas, desenvolvida com foco em minimalismo, usabilidade e experiência do usuário.
 
-## Visão Geral
+O projeto permite converter valores entre diferentes moedas de forma dinâmica, exibindo informações visuais de cada moeda e mantendo uma interface moderna, responsiva e intuitiva.
 
-O Coinvert é uma aplicação web que permite converter valores entre diferentes moedas de forma dinâmica. O sistema foi desenvolvido com foco em simplicidade, desempenho e organização de código, sendo ideal para portfólio e evolução futura.
+## Demonstração
+
+Interface do projeto:
+
+![Coinvert](./prints/coinvert-print-1.png)
+![Coinvert](./prints/coinvert-print-2.png)
 
 ## Funcionalidades
 
-* Conversão entre qualquer moeda (de → para)
-* Suporte às moedas:
+- Conversão de valores entre diferentes moedas
+- Seleção dinâmica da moeda de origem e destino
+- Suporte a múltiplas moedas:
+  - Real Brasileiro (BRL)
+  - Dólar Americano (USD)
+  - Euro (EUR)
+  - Libra Esterlina (GBP)
+  - Bitcoin (BTC)
+- Exibição de nome, símbolo e imagem da moeda selecionada
+- Formatação automática dos valores convertidos
+- Tratamento e limpeza do valor digitado
+- Conversão utilizando o Real Brasileiro como base intermediária
+- Interface moderna, responsiva e com visual profissional
 
-  * Real Brasileiro (BRL)
-  * Dólar Americano (USD)
-  * Euro (EUR)
-  * Libra Esterlina (GBP)
-  * Bitcoin (BTC)
-* Seleção dinâmica de moeda de origem e destino
-* Atualização automática da interface (nome, símbolo e imagem)
-* Formatação específica para cada moeda
-* Tratamento e limpeza do valor digitado
-* Interface simples e responsiva
+## Tecnologias utilizadas
 
-## Tecnologias Utilizadas
+- HTML5
+- CSS3
+- JavaScript (Vanilla)
 
-* HTML5
-* CSS3
-* JavaScript (Vanilla)
+## Estrutura do projeto
 
-## Estrutura do Projeto
-
-```id="estrut1"
+```txt
 coinvert/
 ├── index.html
 ├── style.css
 ├── scripts.js
-└── assets/
-    ├── br.png
-    ├── usa.png
-    ├── euro.png
-    ├── libra.png
-    ├── bitcoin.png
-    ├── arrow.png
-    └── logo.gif
+├── assets/
+│   ├── br.png
+│   ├── usa.png
+│   ├── euro.png
+│   ├── libra.png
+│   ├── bitcoin.png
+│   ├── arrow.png
+│   └── logo.gif
+├── prints/
+│   ├── coinvert-print-1.png
+│   └── coinvert-print-2.png
+└── README.md
 ```
 
-## Como Funciona
-
-A lógica de conversão utiliza o Real (BRL) como base intermediária.
-
-Fluxo:
-
-1. O valor inserido é convertido para Real
-2. O valor em Real é convertido para a moeda de destino
-
-Isso permite realizar conversões entre qualquer par de moedas sem necessidade de múltiplas condições.
-
-##  Autor
+## Autor
 
 André Vinícius Branches Cunha
